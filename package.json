@@ -1,0 +1,29 @@
+{
+  "name": "s3-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for AWS S3 (and S3-compatible) object storage — supports object CRUD for website hosting and page maintenance",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "s3-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.0.0",
+    "@modelcontextprotocol/sdk": "^1.6.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
