@@ -1,3 +1,5 @@
+
+
 # s3-mcp-server
 
 MCP server for AWS S3 (and S3-compatible) object storage. Provides tools to list, read, upload, delete, and copy objects — designed for website hosting maintenance and page management.
@@ -48,6 +50,8 @@ All sensitive configuration is provided via environment variables in the MCP cli
 ## Usage
 
 ### Install and build
+
+Requires Node.js 18 or later.
 
 ```bash
 npm install
